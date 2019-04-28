@@ -1,1 +1,10 @@
-Welcome to the mall_open_api wiki!
+**接口统一返回格式**
+
+    {    
+        "code": 200,
+        "msg": "同步成功",
+        "data":{}
+    }
+
+**接口统一返回说明**
+
